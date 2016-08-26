@@ -1,1 +1,1 @@
-writed by kimhohyun21
+written by kimhohyun21
