@@ -1,3 +1,5 @@
+아래의 방법은 고정IP를 가졌을 때, 유용함.
+
 ### 1. oracle File 수정
   * 명령어프롬프트에서 ipconfig로 자신 컴퓨터의 ip확인  
   * "C:\app\sist\product\11.2.0\dbhome_1\NETWORK\ADMIN" 에 접속
